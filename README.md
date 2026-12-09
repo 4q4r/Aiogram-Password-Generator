@@ -63,7 +63,7 @@ flowchart TD
     G -->|"sgenerate += 1"| C
     G --> L["28 × random.choice(chars)"]
     L --> P["password, 28 chars"]
-    P -->|"HTML: Твой пароль + code block"| U
+    P -->|"HTML message with code block"| U
     P -.->|"send fails"| F["plain text: label, then password"]
     F --> U
 
